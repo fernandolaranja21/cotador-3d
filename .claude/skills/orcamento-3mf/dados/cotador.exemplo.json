@@ -1,0 +1,86 @@
+{
+  "_sobre": "Exemplo. A skill usa dados/cotador.json (seus custos reais, que não vão para o GitHub); se ele não existir, usa este arquivo. Para criar o seu, copie este arquivo para cotador.json e troque os valores, ou peça ao Claude para gerar a partir do banco do cotador.",
+  "config": {
+    "tarifa": 1.1,
+    "maoObra": 30,
+    "falha": 15,
+    "sobra": 5,
+    "precoPadrao": 120,
+    "setupMin": 10,
+    "acabMin": 0,
+    "atendMin": 10,
+    "margens": [
+      40,
+      60,
+      80,
+      100
+    ],
+    "impressoras": [
+      {
+        "id": "x2d",
+        "nome": "X2D",
+        "potencia": 150,
+        "valor": 5000,
+        "acessorios": 0,
+        "vida": 10000,
+        "manut": 0.2
+      },
+      {
+        "id": "qidi",
+        "nome": "Qidi Max 4",
+        "potencia": 150,
+        "valor": 5000,
+        "acessorios": 0,
+        "vida": 10000,
+        "manut": 0.2
+      },
+      {
+        "id": "hicombo",
+        "nome": "Hi Combo",
+        "potencia": 150,
+        "valor": 5000,
+        "acessorios": 0,
+        "vida": 10000,
+        "manut": 0.2
+      },
+      {
+        "id": "c5pro",
+        "nome": "Creator 5 Pro",
+        "potencia": 150,
+        "valor": 5000,
+        "acessorios": 0,
+        "vida": 10000,
+        "manut": 0.2
+      }
+    ]
+  },
+  "filamentos": [
+    {
+      "id": "f01",
+      "n": 1,
+      "marca": "Marca A",
+      "material": "PLA",
+      "cor": "Branco",
+      "precoRolo": 110,
+      "pesoRolo": 1000
+    },
+    {
+      "id": "f02",
+      "n": 2,
+      "marca": "Marca A",
+      "material": "PLA",
+      "cor": "Preto",
+      "precoRolo": 110,
+      "pesoRolo": 1000
+    },
+    {
+      "id": "f03",
+      "n": 3,
+      "marca": "Marca B",
+      "material": "PETG",
+      "cor": "Cinza",
+      "precoRolo": 130,
+      "pesoRolo": 1000
+    }
+  ]
+}

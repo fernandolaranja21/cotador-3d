@@ -21,6 +21,22 @@ Plataforma para quem vende impressão 3D: cotador de preço, catálogo de produt
 
 Quando você muda o preço de um filamento ou um custo, o Catálogo avisa quais preços publicados ficaram diferentes e publica os novos com um clique.
 
+## Orçar um arquivo pelo celular (skill do Claude)
+
+A pasta `.claude/skills/orcamento-3mf` é uma *skill*: um roteiro com um script que o Claude usa quando você manda um arquivo 3D numa conversa. Ela:
+
+1. lê o arquivo (`.3mf`, inclusive projetos do Bambu Studio/OrcaSlicer; `.stl`; `.gcode`);
+2. se o arquivo já vier fatiado, usa o peso e o tempo exatos que estão nele;
+3. senão, fatia com o PrusaSlicer usando um perfil aproximado da impressora (X2D, Qidi Max 4, Hi Combo ou Creator 5 Pro);
+4. se não houver fatiador disponível, estima pela geometria da peça e avisa que é estimativa;
+5. calcula o preço com a mesma conta do cotador e devolve as 4 opções de acréscimo e uma mensagem pronta para o cliente.
+
+**Para usar no app do Claude (celular ou computador):** em claude.ai → **Configurações → Recursos (Capabilities)**, ligue **Execução de código e criação de arquivos** e, em **Skills**, envie o arquivo `orcamento-3mf.zip` (a pasta `.claude/skills/orcamento-3mf` compactada, com o seu `dados/cotador.json`). Depois é só anexar o arquivo numa conversa e pedir "orça isso", "quanto fica 10 desse em PLA branco na Qidi?" etc.
+
+**No Claude Code**, abrindo uma sessão neste repositório, a skill já está disponível.
+
+Os custos usados ficam em `dados/cotador.json`, que **não vai para o GitHub** (este repositório é público). Sem ele, a skill usa `dados/cotador.exemplo.json` e avisa que o preço não vale. Se a conversa tiver o conector da Cloudflare, a skill lê os valores atuais direto do banco do cotador. Para deixar o tempo mais preciso, ajuste `fatorTempo` da impressora em `dados/impressoras.json` comparando com impressões reais (levou 10% a mais → `1.10`), ou peça para o próprio Claude ajustar.
+
 ## Como instalar na sua conta Cloudflare (Windows)
 
 Você precisa de:

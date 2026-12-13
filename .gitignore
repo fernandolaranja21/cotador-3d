@@ -7,3 +7,9 @@ node_modules/
 wrangler.jsonc
 seed.local.sql
 *-log.txt
+
+# Custos reais da skill de orçamento (ficam só no seu computador / no pacote da skill)
+.claude/skills/orcamento-3mf/dados/cotador.json
+
+# Python
+__pycache__/

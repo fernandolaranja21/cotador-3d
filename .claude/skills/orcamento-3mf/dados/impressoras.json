@@ -1,0 +1,40 @@
+{
+  "_sobre": "Perfis usados para fatiar no PrusaSlicer. São aproximações das impressoras (mesa, velocidades, acelerações). Ajuste 'fatorTempo' e 'fatorPeso' comparando com impressões reais: se a impressora levou 10% a mais do que o previsto, use fatorTempo 1.10. 'inicioMin' é o tempo de aquecimento/calibração somado a cada mesa. 'vazaoMedia' (mm³/s) só é usada no modo estimativa, quando não há fatiador.",
+  "padrao": "x2d",
+  "impressoras": {
+    "x2d": {
+      "nome": "Bambu Lab X2D", "custoId": "x2d", "apelidos": ["x2d", "bambu", "bambu lab"],
+      "mesa": [256, 256], "altura": 260, "bico": 0.4,
+      "velocidades": {"paredeExterna": 200, "paredeInterna": 300, "preenchimento": 270, "solido": 250, "topo": 200, "suporte": 150, "ponte": 50, "deslocamento": 500, "primeiraCamada": 50},
+      "aceleracoes": {"padrao": 10000, "paredeExterna": 5000, "preenchimento": 10000, "deslocamento": 10000, "primeiraCamada": 500, "maxima": 20000},
+      "vazaoMaxima": 21, "inicioMin": 6, "fatorTempo": 1.0, "fatorPeso": 1.0, "vazaoMedia": 16.3
+    },
+    "qidi": {
+      "nome": "Qidi Max 4", "custoId": "qidi", "apelidos": ["qidi", "max 4", "max4", "qidi max"],
+      "mesa": [390, 390], "altura": 340, "bico": 0.4,
+      "velocidades": {"paredeExterna": 200, "paredeInterna": 300, "preenchimento": 300, "solido": 250, "topo": 200, "suporte": 150, "ponte": 50, "deslocamento": 500, "primeiraCamada": 50},
+      "aceleracoes": {"padrao": 10000, "paredeExterna": 5000, "preenchimento": 10000, "deslocamento": 10000, "primeiraCamada": 500, "maxima": 20000},
+      "vazaoMaxima": 24, "inicioMin": 5, "fatorTempo": 1.0, "fatorPeso": 1.0, "vazaoMedia": 17.0
+    },
+    "hicombo": {
+      "nome": "Creality Hi Combo", "custoId": "hicombo", "apelidos": ["hi", "hi combo", "creality", "creality hi"],
+      "mesa": [260, 260], "altura": 300, "bico": 0.4,
+      "velocidades": {"paredeExterna": 200, "paredeInterna": 300, "preenchimento": 270, "solido": 250, "topo": 200, "suporte": 150, "ponte": 50, "deslocamento": 500, "primeiraCamada": 50},
+      "aceleracoes": {"padrao": 8000, "paredeExterna": 5000, "preenchimento": 8000, "deslocamento": 8000, "primeiraCamada": 500, "maxima": 12000},
+      "vazaoMaxima": 24, "inicioMin": 4, "fatorTempo": 1.0, "fatorPeso": 1.0, "vazaoMedia": 16.0
+    },
+    "c5pro": {
+      "nome": "Flashforge Creator 5 Pro", "custoId": "c5pro", "apelidos": ["creator", "creator 5", "c5", "flashforge"],
+      "mesa": [300, 300], "altura": 300, "bico": 0.4,
+      "velocidades": {"paredeExterna": 200, "paredeInterna": 300, "preenchimento": 300, "solido": 250, "topo": 200, "suporte": 150, "ponte": 50, "deslocamento": 500, "primeiraCamada": 50},
+      "aceleracoes": {"padrao": 10000, "paredeExterna": 5000, "preenchimento": 10000, "deslocamento": 10000, "primeiraCamada": 500, "maxima": 20000},
+      "vazaoMaxima": 24, "inicioMin": 5, "fatorTempo": 1.0, "fatorPeso": 1.0, "vazaoMedia": 17.0
+    }
+  },
+  "processo": {
+    "_sobre": "Padrão parecido com o '0.20mm Standard' do Bambu Studio. Um projeto .3mf que já traga essas configurações (camada, paredes, preenchimento, suporte) tem prioridade, e o pedido do usuário tem prioridade sobre os dois.",
+    "camada": 0.2, "primeiraCamada": 0.2, "paredes": 2, "topo": 5, "fundo": 3,
+    "preenchimento": 15, "padraoPreenchimento": "grid", "suporte": false
+  },
+  "densidades": {"PLA": 1.24, "PETG": 1.27, "ABS": 1.04, "ASA": 1.07, "TPU": 1.21, "NYLON": 1.14, "PA": 1.14, "PC": 1.20, "PVA": 1.23}
+}
